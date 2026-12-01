@@ -1,0 +1,31 @@
+# Secrets: the judge's API token and any cloud credentials live here, never in Git.
+.env
+
+# Run artifacts (the ledger experiments.jsonl IS tracked; runs/ holds each run's files).
+runs/
+profiles/
+out.json
+
+# Local working files, not published: the agent loop's notes, the judge's own problem files
+# (`python -m harness init` fetches them), research scratch, and the generated kernel variants.
+# Published: the final submission and the CUDA sources it is built from.
+CLAUDE.md
+PLAN.md
+data/
+problems/
+research_notes/
+/C:/
+kernels/muse_attention_decode/*.py
+!kernels/muse_attention_decode/v077_coop_b1.py
+kernels/muse_attention_decode/cuda/cluster/tests/
+kernels/muse_attention_decode/cuda/decode/sweep/
+*.cu.txt
+kernels/muse_bf16_proj/
+kernels/muse_decode_layer/
+kernels/muse_moe_w4a16/
+kernels/muse_prefill_layer/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
